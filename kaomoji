@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>原初の少年たち</title>
+
+<style>
+body{
+    font-family: "Hiragino Kaku Gothic Pro", "Yu Gothic", sans-serif;
+    text-align:center;
+    background:#f6f6f6;
+    margin:0;
+}
+
+header{
+    background:#222;
+    color:white;
+    padding:30px;
+}
+
+h1{
+    margin:0;
+    font-size:40px;
+}
+
+h2{
+    margin-top:10px;
+    font-weight:normal;
+}
+
+.download{
+    margin:30px;
+}
+
+.download a{
+    background:#0078ff;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>原初の少年たち</h1>
+<h2>原初少年</h2>
+</header>
+
+<div class="download">
+<a href="ダウンロードURL" download>ファイルをダウンロード</a>
+</div>
+
+<section class="gallery">
+
+<img src="image1.jpg" alt="イラスト1">
+<img src="image2.jpg" alt="イラスト2">
+<img src="image3.jpg" alt="イラスト3">
+<img src="image4.jpg" alt="イラスト4">
+<img src="image5.jpg" alt="イラスト5">
+<img src="image6.jpg" alt="イラスト6">
+<img src="image7.jpg" alt="イラスト7">
+<img src="image8.jpg" alt="イラスト8">
+<img src="image9.jpg" alt="イラスト9">
+
+</section>
+
+</body>
+</html>
